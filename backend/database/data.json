@@ -1,4 +1,11 @@
 {
-  "users": [],
+  "users": [
+    {
+      "id": "840b154d-5374-401b-9aad-60cbfa8be2a7",
+      "username": "sam",
+      "password": "0000",
+      "profilePicture": ""
+    }
+  ],
   "tips": []
 }
